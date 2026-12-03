@@ -203,7 +203,7 @@ import { discordUrl, submitUrl } from '../links';
         A complete submission has <strong>three parts</strong>: a scientific paper, a public code repository, and a pitch video. All three are required to be considered for an award.
       </p>
 
-      <ol class="list-decimal list-inside space-y-3 text-gray-600 mb-14 ml-1">
+      <ol class="list-decimal list-inside space-y-3 text-gray-600 mb-4 ml-1">
         <li>
           <strong>Scientific paper, up to 5 pages</strong> — a PDF in double-column
           <a href="https://www.acm.org/publications/proceedings-template" class="text-indigo-600 hover:underline">ACM format</a>
@@ -217,6 +217,12 @@ import { discordUrl, submitUrl } from '../links';
           <a href="https://docs.google.com/presentation/d/1Spw4jJY4EMfca-S9v5YgR1F6E7alMJ3g0vhYLiVTcyE" class="text-indigo-600 hover:underline">official slides template</a>.
         </li>
       </ol>
+
+      <p class="text-gray-600 mb-14 ml-1">
+        <strong>Single-blind review:</strong> authors can include their names and affiliations (the author list) in the PDF. Judges will see who the authors are; authors will not see who the judges are.
+        <br />
+        <strong>PC conflicts:</strong> when you submit on HotCRP, please specify your PC conflicts carefully, such as judges who are your advisors, advisees, collaborators, or colleagues at your institution, so they are kept away from your submission.
+      </p>
 
       <h4 class="font-semibold text-gray-900 mb-3">Evaluation Criteria</h4>
       <div class="grid sm:grid-cols-2 gap-4 mb-14">
@@ -326,6 +332,7 @@ import { discordUrl, submitUrl } from '../links';
           { name: 'Xiaojing Liao', title: 'Associate Professor', affiliation: 'UIUC' },
           { name: 'Long Cheng', title: 'Associate Professor', affiliation: 'Clemson University' },
           { name: 'Yue Xiao', title: 'Assistant Professor', affiliation: 'William & Mary' },
+          { name: 'Yifan Zhang', title: 'Assistant Professor', affiliation: 'San Diego State University' },
         ].map(judge => (
           <div class="bg-white border border-gray-200 rounded-xl p-6">
             <p class="font-bold text-gray-900">
